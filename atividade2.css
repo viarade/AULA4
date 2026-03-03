@@ -1,0 +1,25 @@
+body {
+    background-color: blue;
+}
+
+#titulo {
+    color: yellow;
+    background-color: blue;
+}
+
+h2 {
+    background-color: yellow;
+    border-style: solid;
+}
+
+li {
+    color: white;
+}
+
+#list1 {
+    color: red;
+}
+
+#list2 {
+    color: red;
+}

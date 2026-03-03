@@ -1,0 +1,23 @@
+body {
+    background-color: rgb(85, 85, 85);
+}
+
+p {
+    color: white;
+    font-size: 20px;
+    border-style: none yellow 3px;
+}
+.texto{
+    background-color: rgb(218, 103, 103);
+    font-size: 20px;
+}
+
+h2 {
+    color: red;
+    font-size: 20px;
+}
+#rodape{
+    background-color: rgb(218, 103, 103);
+
+    font-size: 50px;
+}
